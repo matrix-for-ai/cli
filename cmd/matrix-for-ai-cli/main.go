@@ -9,7 +9,7 @@ import (
 	"os"
 )
 
-const version = "1.2.0"
+const version = "1.2.1"
 
 func main() {
 	log.SetFlags(0)
