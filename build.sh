@@ -4,7 +4,7 @@
 #        ./build.sh e2e URL   against a disposable appservice at URL (MATRIX_AI_ADMIN_TOKEN if its signup is closed)
 set -eu
 cd "$(dirname "$0")"
-GO_IMAGE=docker.io/library/golang@sha256:d200d2dd76b03a99b52651fd1325aff7dcd35422c35c01bac56571b0507f3deb # 1.27-alpine
+GO_IMAGE=docker.io/library/golang@sha256:373193bcdbf03ded14f4fce730caddd5fd877bebf719d7829c50a75589e45c8d # 1.27-alpine
 run() { podman run --rm -v "$PWD:/src:Z" -w /src -e CGO_ENABLED=0 -e GOFLAGS=-trimpath "$@"; }
 
 if [ "${1:-}" = e2e ]; then
